@@ -1,9 +1,8 @@
 ---
 title: Community
+type: community
+description: "Join the Tekton community — Slack, working groups, contribution guides, and governance."
 menu:
   main:
     weight: 50
 ---
-
-Find more information on the [Tekton Community
-repository](https://github.com/tektoncd/community).
