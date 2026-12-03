@@ -27,13 +27,6 @@ other = """
 Copyright © {{ .year }} The Tekton Authors, a Series of LF Projects, LLC. For website terms of use, trademark policy and other project policies please see <a href="https://lfprojects.org/policies/" target="_blank" rel="noreferrer">lfprojects.org/policies</a>.
 """
 
-[footer_all_rights_reserved]
-other = """
-The Linux Foundation®. All rights reserved. The Linux Foundation has registered trademarks and uses trademarks. 
-For a list of trademarks of The Linux Foundation, please see our [Trademark Usage page](https://www.linuxfoundation.org/trademark-usage). 
-Linux&nbsp;is a registered trademark of Linus Torvalds. [Privacy Policy](https://www.linuxfoundation.org/privacy/) and [Terms of Use](https://www.linuxfoundation.org/terms/).
-"""
-
 # Navigation text
 [nav_main]
 other = "Main navigation"
